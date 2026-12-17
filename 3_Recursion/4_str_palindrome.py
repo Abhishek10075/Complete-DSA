@@ -79,4 +79,17 @@ class Solution(object):
 
             
         
+    #Reverse the string and check with original string
+    def reverseString(self, s: str) -> str:
+        # code here
+        s=list(s)
+        n=len(s)-1
+        l=0
+        r=n
+        while l<=r:
+            s[l],s[r]=s[r],s[l]
+            l+=1
+            r-=1
+        s=''.join(s)
+        return s
 

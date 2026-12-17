@@ -1,3 +1,4 @@
+
 #Solution 1 ->Brute
 class Solution:
     def sort012(self, arr):

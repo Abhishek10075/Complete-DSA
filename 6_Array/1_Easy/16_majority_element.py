@@ -44,7 +44,6 @@ SC=o(1)
 '''              
 
 
-#Boyer-Moore Majority Vote Algorithm
 #Solution 3->Better
 class Solution:
     def majorityElement(self, arr):
@@ -66,7 +65,7 @@ class Solution:
 TC=o(n)
 SC=o(n)
 '''
-    
+#Boyer-Moore Majority Vote Algorithm
 #Solution 4 ->Optimal 
 class Solution:
     def majorityElement(self, arr):
